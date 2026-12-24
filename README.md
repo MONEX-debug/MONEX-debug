@@ -2,6 +2,20 @@
 
 Building and testing AI tools, automation workflows, and web projects.
 
+## Agent skills
+
+- **[free-trial-audit](https://github.com/MONEX-debug/free-trial-audit)** — audit an AI tool / SaaS free trial before entering a card: evidence ledger, money-risk and account-ownership checks, exit plan, Go / Trial-with-guardrails / Skip verdict.
+
+  ```
+  npx skills add MONEX-debug/free-trial-audit
+  ```
+
+- **[skill-safety-audit](https://github.com/MONEX-debug/skill-safety-audit)** — audit an agent skill before installing it: scripts, network calls, credential requests, permission claims, Install / Install-with-limits / Do-not-install verdict.
+
+  ```
+  npx skills add MONEX-debug/skill-safety-audit
+  ```
+
 ## Focus
 
 - AI tools and automation
