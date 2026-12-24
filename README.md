@@ -16,6 +16,18 @@ Building and testing AI tools, automation workflows, and web projects.
   npx skills add MONEX-debug/skill-safety-audit
   ```
 
+- **[new-model-audit](https://github.com/MONEX-debug/new-model-audit)** — audit a new AI model launch before switching: official vs social claims, real access, dated pricing, benchmark checks, Switch / Test / Wait / Skip verdict.
+
+  ```
+  npx skills add MONEX-debug/new-model-audit
+  ```
+
+- **[context-diet](https://github.com/MONEX-debug/context-diet)** — put a bloated prompt on a diet: token estimate, repeated blocks, dead instructions, oversized examples, cuts with estimated savings.
+
+  ```
+  npx skills add MONEX-debug/context-diet
+  ```
+
 ## Focus
 
 - AI tools and automation
