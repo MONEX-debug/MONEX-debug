@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm MONEX
 
-<!--
-**MONEX-debug/MONEX-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building and testing AI tools, automation workflows, and web projects.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI tools and automation
+- Web research and data workflows
+- QA, testing, and product exploration
+
+## Currently
+
+- Learning GitHub and open source
+- Building small, practical projects and documenting what I learn
